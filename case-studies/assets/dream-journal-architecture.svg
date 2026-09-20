@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="470" viewBox="0 0 1120 470" role="img" aria-labelledby="title desc">
+<title id="title">Capture, generation, and connection</title><desc id="desc">Mobile flows backed by persistent records and asynchronous service integrations. Simplified architecture. Background media and social flows are represented separately.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#557d89"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,Arial,sans-serif}.title{font-size:28px;font-weight:650;fill:#143444}.subtitle{font-size:16px;fill:#536d79}.label{font-size:12px;font-weight:700;letter-spacing:1.4px;fill:#51747a}.node{font-size:19px;font-weight:650;fill:#173b47}.detail{font-size:15px;fill:#466574}.note{font-size:14px;fill:#5b747d}</style>
+<rect width="1120" height="470" rx="18" fill="#f6f9fa"/>
+<text x="48" y="43" class="label">IMPLEMENTATION CASE STUDY</text>
+<text x="48" y="83" class="title">Capture, generation, and connection</text>
+<text x="48" y="112" class="subtitle">Mobile flows backed by persistent records and asynchronous service integrations.</text>
+<rect x="48" y="181" width="220" height="98" rx="12" fill="#ffffff" stroke="#cadadf"/>
+<text x="66" y="210" class="node">Mobile capture</text>
+<text x="66" y="233" class="detail">Voice or text</text>
+<text x="66" y="252" class="detail">Transcription upload</text><rect x="308" y="181" width="220" height="98" rx="12" fill="#e8f4f1" stroke="#cadadf"/>
+<text x="326" y="210" class="node">Journal backend</text>
+<text x="326" y="233" class="detail">Entry and job records</text>
+<text x="326" y="252" class="detail">Application state</text><rect x="568" y="181" width="220" height="98" rx="12" fill="#ffffff" stroke="#cadadf"/>
+<text x="586" y="210" class="node">Interpretation</text>
+<text x="586" y="233" class="detail">Reference retrieval</text>
+<text x="586" y="252" class="detail">User-selected traditions</text><rect x="828" y="181" width="244" height="98" rx="12" fill="#ffffff" stroke="#cadadf"/>
+<text x="846" y="210" class="node">Mobile experience</text>
+<text x="846" y="233" class="detail">Journal and media</text>
+<text x="846" y="252" class="detail">Optional connections</text><path d="M 268 230 H 308" fill="none" stroke="#557d89" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)"/><path d="M 528 230 H 568" fill="none" stroke="#557d89" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)"/><path d="M 788 230 H 828" fill="none" stroke="#557d89" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)"/><rect x="308" y="337" width="320" height="72" rx="12" fill="#ffffff" stroke="#cadadf"/>
+<text x="326" y="366" class="node">Media jobs</text>
+<text x="326" y="389" class="detail">Provider queue and callback handling</text><rect x="688" y="337" width="384" height="72" rx="12" fill="#ffffff" stroke="#cadadf"/>
+<text x="706" y="366" class="node">Matching &amp; identity controls</text>
+<text x="706" y="389" class="detail">Vector candidates, reranking, reveal consent</text><path d="M 418 279 V 337" fill="none" stroke="#557d89" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)"/><path d="M 678 279 V 309 H 880 V 337" fill="none" stroke="#557d89" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="48" y="442" class="note">Simplified architecture. Background media and social flows are represented separately.</text>
+</svg>
