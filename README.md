@@ -1,54 +1,60 @@
-# Savas Tutumlu
+## I build whole systems alone, and I'm still there when people start using them.
 
-Software engineer at **[Stratagem Systems](https://stratagem-systems.com/)**. I build web and mobile products, AI integrations, and tools that make everyday workflows easier.
+I'm Savaş Tutumlu, a software engineer in Istanbul. One of my systems scores a school's handwritten homework. Another I built and ran for a factory for fifteen months, and the factory now owns it. Four are apps in the App Store. Here is what was hard about them, and what I got wrong.
 
-My work spans the interface, application logic, and supporting services. Most of my product code lives in private repositories; the case studies below explain selected implementations without publishing that source.
+### A school's handwritten homework
 
-## Selected work
+Pupils photograph their paper homework. A rented vision model reads each answer against the teacher's key, my code checks what it says and does the sum, and the teacher can change any score. From 1 September to 9 November 2026: 260 pupils, 4,678 papers, 35,705 questions.
 
-| Project | What I built | Read more |
-| --- | --- | --- |
-| Document capture & async analysis | Camera capture, cropping, ordered uploads, and job tracking integrated with an assessment portal. | [Case study](case-studies/document-capture.md) |
-| Legal research & drafting | Structured document ingestion, exact and semantic retrieval, streaming research, and an editable drafting workspace. | [Case study](case-studies/research-workspace.md) |
-| Mobile AI journal | Voice capture, reference-assisted interpretation, background media generation, and optional social matching. | [Case study](case-studies/mobile-ai-journal.md) |
+One day in September it refused a child's whole paper three times, because one question was blank. A check of mine wanted to know how many parts the answer had, and there was no answer. I took the check out the same afternoon. Now the model has to say "blank" in words, a missing part is read again, and an answer the model is unsure of goes on a list for the teacher.
 
-Each case study includes an architecture diagram and explains the implementation decisions behind the workflow.
+[How a paper gets its score](case-studies/homework-reader.md)
 
-## Open source
+### 241 companies, called before the exchange spoke
 
-**[Repository Visibility Audit](https://github.com/savastutumlu95/repo-visibility-audit)** — a read-only Python CLI that checks which repositories in your GitHub account are public. Includes JSON output and an allowlist check for automation.
+Most of my code is private, so here is something you can check without trusting me. On 28 September 2026 I published which companies would leave Borsa Istanbul's Islamic index and which would stay, and the Internet Archive kept a copy. The exchange published its own list about 38 hours later.
 
-## What would your seventh test check?
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="case-studies/assets/index-241-dark.png">
+  <img src="case-studies/assets/index-241-light.png" width="620" alt="241 small squares, one for each company. 31 are filled: I said they would leave, and they left. 3 are outlined: I said they would stay, and they left. The other 207 stayed, as I said.">
+</picture>
 
-In this code review exercise, two requests share a job that fails. One caller clears the cache. The other is still logging the error when a retry creates ticket `#401`.
+That is 238 right. "Everyone stays" would have scored 207. It runs on written rules over the forms the companies file, with no machine learning. Two institutions have no form, and I set those by hand. One of my three misses still annoys me: the answer was on the company's form, my program had stored it, and my forecast never looked.
 
-Two proposed patches pass the same six tests. In the first, the slow caller finally runs this line.
+[The three misses, and a bug that got past my checks](case-studies/index-forecast.md) · [My list, as archived](https://web.archive.org/web/20260928055246/https://www.saglama.com/cagri) · [The result](https://www.saglama.com/en/indices/changes/2026-10)
 
-```js
-jobs.delete(eventId)
-```
+### A factory, from the quote to the shipment
 
-**If the same event arrives again, do you get `#401` or a new ticket?**
+Sales, production, purchasing and stock in one system, in TypeScript on PostgreSQL, tied to the accounting they already had.
 
-[Run the seventh test](https://savastutumlu.com/tr/akademi/ekip/en/) or [download the single Node.js file](https://savastutumlu.com/tr/akademi/ekip/en/#file). It uses fictional tickets and runs locally with Node.js 22 or newer and no extra packages.
+In July 2026 finished jobs kept coming back in the next day's plan. The planners had pressed "completed" and skipped the box count, and my code believed the count. It was repaired the same day. In September the code, the database and the hosting moved to the company's own accounts, and I removed my access.
 
-<details>
-<summary>See the fix</summary>
+[The plan that filled itself, and the handover](case-studies/factory-system.md)
 
-The old handler deletes the retry’s result. The next delivery opens `#402`. Check which promise owns the entry before removing it.
+### Prayer times, to the minute
 
-```js
-if (jobs.get(eventId) === failed) jobs.delete(eventId)
-```
+[Mawla](https://www.mawla.app), my prayer app, ran a minute early at sunset. I added a minute, compared six cities and shipped it. Every day I had compared was in October. When I checked the year ahead, my fix was late on 254 of 387 days in Istanbul, so I threw it away and moved to the official tables.
 
-That protects this in-memory cache in one process. Two workers with separate caches can still write twice.
+[How a reminder finds its minute](case-studies/prayer-times.md) · [All four apps](https://apps.apple.com/us/developer/savas-tutumlu/id1875907690)
 
-</details>
+### Google Ads, in code
 
-I teach code review with AI agents. [Bring your own bug to a private lesson or try the exercise with your team](https://savastutumlu.com/tr/akademi/ekip/en/#lesson).
+About $510,000 of ad budget since 2023. $430,000 of it went into one surgeon's account: 47,000 leads, at about $9 each. A lead is somebody who tapped through to the clinic's WhatsApp or sent its form. The code I use now sends a new campaign to Google as one request, lets Google check it before anything exists, and creates it switched off.
 
-## Working with me
+[How I run ads](https://savastutumlu.com/google-ads)
 
-I work with TypeScript, JavaScript, Python, React, and mobile application tooling. I care about clear interfaces, maintainable code, and checking that the complete workflow behaves as intended.
+### Also mine
 
-[Stratagem Systems](https://stratagem-systems.com/) · [LinkedIn](https://linkedin.com/in/savas-tutumlu) · [GitHub](https://github.com/savastutumlu95)
+A [Mac app](https://okulyazilimevi.com/otocropper) (page in Turkish) that cuts a scanned question book into single questions, with a small vision model I trained myself. A [3D island](https://savastutumlu.com/work/) you sail around in a browser, built on an open-source engine, where homework done right fills the tank. [SetupMotion](https://setupmotion.com), which turns a product manual into an assembly film.
+
+### Coding agents
+
+Agents type most of the code. I decide what gets built, look at what comes out, and find out why it breaks. The check that refused the child's paper was careful code, and its tests passed. It took a child to show it was wrong. Answering for that is my job.
+
+### From 1 February 2027
+
+I'm looking for product, founding, forward-deployed or applied-AI work. A contract from Istanbul suits me best. A role is good too, and for the right one I'd move.
+
+Tell me what you want built, and I'll tell you how I'd build it and where I think it breaks first. On a call I can open the homework reader for you, filled with invented pupils.
+
+**savas@savastutumlu.com** · [CV](https://savastutumlu.com/cv/) · [Proof sheet](https://savastutumlu.com/proof/) · [LinkedIn](https://linkedin.com/in/savas-tutumlu)
