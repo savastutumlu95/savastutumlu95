@@ -4,7 +4,7 @@ I'm Savaş Tutumlu, a software engineer in Istanbul. One of my systems scores a 
 
 ### A school's handwritten homework
 
-Pupils photograph their paper homework. A rented vision model reads each answer against the teacher's key, my code checks what it says and does the sum, and the teacher can change any score. From 1 September to 9 November 2026: 260 pupils, 4,678 papers, 35,705 questions.
+Pupils photograph their paper homework. A rented vision model reads each answer against the teacher's key, my code checks what it says and does the sum, and the teacher can change any score. From 1 September to 22 December 2026: 260 pupils, 6,491 papers, 54,815 questions.
 
 One day in September it refused a child's whole paper three times, because one question was blank. A check of mine wanted to know how many parts the answer had, and there was no answer. I took the check out the same afternoon. Now the model has to say "blank" in words, a missing part is read again, and an answer the model is unsure of goes on a list for the teacher.
 
@@ -21,7 +21,13 @@ Most of my code is private, so here is something you can check without trusting 
 
 That is 238 right. "Everyone stays" would have scored 207. It runs on written rules over the forms the companies file, with no machine learning. Two institutions have no form, and I set those by hand. One of my three misses still annoys me: the answer was on the company's form, my program had stored it, and my forecast never looked.
 
-[The three misses, and a bug that got past my checks](case-studies/index-forecast.md) · [My list, as archived](https://web.archive.org/web/20260928055246/https://www.saglama.com/cagri) · [The result](https://www.saglama.com/en/indices/changes/2026-10)
+**[Run it yourself](https://github.com/savastutumlu95/index-forecast-241)** · [The three misses, and a bug that got past my checks](case-studies/index-forecast.md) · [My list, as archived](https://web.archive.org/web/20260928055246/https://www.saglama.com/cagri) · [The result](https://www.saglama.com/en/indices/changes/2026-10)
+
+### The engine behind it, open
+
+[saglama-engine](https://github.com/savastutumlu95/saglama-engine) is the code [Sağlama](https://www.saglama.com/en) measures listed companies with. Clone it and type `make`: it computes 16 real companies again from the lines in their own statements and compares them with what the site prints.
+
+Where a statement leaves a doubt it gives a range. When it meets a debt line it can't place, it refuses the whole statement, because no figure is better than a wrong one. [How it learned that](https://github.com/savastutumlu95/saglama-engine/blob/main/docs/the-3.38-percent.md) is the page I'd read first.
 
 ### A factory, from the quote to the shipment
 

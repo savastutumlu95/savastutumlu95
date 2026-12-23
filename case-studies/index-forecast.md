@@ -15,6 +15,8 @@ There is no machine learning in it. Three limits, a ten percent margin above eac
 
 It is one review. Ask me again after the next one.
 
+[Run the forecast yourself](https://github.com/savastutumlu95/index-forecast-241): it downloads the archived list, works out every call again and compares it with what happened. The [engine](https://github.com/savastutumlu95/saglama-engine) that reads the statements is open too.
+
 ## How you can tell I didn't edit it afterwards
 
 A date in my own private repository proves nothing to you. So the list was frozen on 28 September at 08:52 in Istanbul, in the [Internet Archive](https://web.archive.org/web/20260928055246/https://www.saglama.com/cagri) (in Turkish). The [exchange's notice](https://www.kap.org.tr/en/Bildirim/1669816) came on 29 September at 23:00. After the freeze the code loads the saved file and never computes it again, and the scoring reads that same file.

@@ -2,7 +2,7 @@
 
 *A private middle school in Istanbul, in use since May 2026. The code is private and the pupils' work stays private, so this is the design and what I learned from it.*
 
-Pupils do their homework on paper and photograph it. The system reads the handwriting and scores every question against the teacher's key. From 1 September to 9 November 2026 it scored 4,678 papers with 35,705 questions, from all 260 pupils in grades 5 to 8.
+Pupils do their homework on paper and photograph it. The system reads the handwriting and scores every question against the teacher's key. From 1 September to 22 December 2026 it scored 6,491 papers with 54,815 questions, from all 260 pupils in grades 5 to 8.
 
 ## What the model decides, and what it doesn't
 
