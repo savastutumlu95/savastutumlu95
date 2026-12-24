@@ -51,7 +51,7 @@ About $510,000 of ad budget since 2023. $430,000 of it went into one surgeon's a
 
 ### Also mine
 
-A [Mac app](https://okulyazilimevi.com/otocropper) (page in Turkish) that cuts a scanned question book into single questions, with a small vision model I trained myself. A [3D island](https://savastutumlu.com/work/) you sail around in a browser, built on an open-source engine, where homework done right fills the tank. [SetupMotion](https://setupmotion.com), which turns a product manual into an assembly film.
+[Otocropper](https://okulyazilimevi.com/otocropper) (page in Turkish), a Mac app that cuts a scanned question book into single questions, with a small vision model I trained myself. On six exam booklets it had never seen, its new version handed over about 89 of 100 questions ready to use; the old one 24. [The public test, failures included](https://github.com/savastutumlu95/otocropper). A [3D island](https://savastutumlu.com/work/) you sail around in a browser, built on an open-source engine, where homework done right fills the tank. [SetupMotion](https://setupmotion.com), which turns a product manual into an assembly film.
 
 ### Coding agents
 
