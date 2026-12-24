@@ -1,6 +1,6 @@
 # The system a factory runs on
 
-*A manufacturer in Istanbul. Built and run by me from May 2025, handed over whole in September 2026. The company owns the code, so I describe the design and name nobody.*
+*A manufacturer in Istanbul. Built and run by me from May 2025, handed over whole in September 2026. The company owns the code, so I describe the design and show no company data.*
 
 An order starts as a quote. It has to be planned onto a machine and a shift, the mould has to be ready, quality has to check the product, purchasing has to bring the material in, and the shipment has to leave. I built one system for that whole path: Next.js and TypeScript on PostgreSQL, tied to the accounting the company already had. It can copy customer and stock cards in from accounting, and an accepted quote goes back as a sales order.
 

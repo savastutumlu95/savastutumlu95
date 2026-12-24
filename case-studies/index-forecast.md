@@ -13,7 +13,7 @@ That is 238 of 241. The honest baseline is high: "everyone stays" would have sco
 
 There is no machine learning in it. Three limits, a ten percent margin above each, and about 240 forms read exactly. The margin matters more than it looks: without it I would have accused eleven companies that stayed. Two institutions have an empty form, and I set them to "stays" by hand before the freeze, because the exchange already listed them that way. Without that it would have been 236.
 
-It is one review. Replayed on the four before it, with only the forms filed by each deadline, the same rule is wrong on 28 of 954 names and "nothing changes" on 149. [All of it, name by name](https://github.com/savastutumlu95/index-forecast-241/blob/main/earlier-reviews/RESULTS.md). The next real one is April 2027, and [its rule is public already](https://github.com/savastutumlu95/index-forecast-241/blob/main/may-2027/PLAN.md).
+It is one review. Replayed on the four before it, with only the forms filed by each deadline, the same rule is wrong on 28 of 954 names (40 without two short lists I made by hand) and "nothing changes" on 149. [All of it, name by name](https://github.com/savastutumlu95/index-forecast-241/blob/main/earlier-reviews/RESULTS.md). The next real one is April 2027, and [its rule is public already](https://github.com/savastutumlu95/index-forecast-241/blob/main/may-2027/PLAN.md).
 
 [Run the forecast yourself](https://github.com/savastutumlu95/index-forecast-241): it downloads the archived list, works out every call again and compares it with what happened. The [engine](https://github.com/savastutumlu95/saglama-engine) that reads the statements is open too.
 
@@ -39,7 +39,7 @@ In October a review of other statements showed that eight companies print their 
 
 The gate had let it through, because it recomputed from the same wrong reading. It could prove the arithmetic. It could not see a misread row.
 
-The fix went live on 17 October, with eight public corrections. Since then a debt line the code doesn't recognise stops the whole statement. No forecast had depended on it. Before the release I ran the new reader over all the companies, and not only those eight. A second change I had packed in would have moved ten other figures that nobody had checked. I took it out.
+The fix went live on 17 October, with eight public corrections. Since then a debt line the code recognises but can't place stops the whole statement. No forecast had depended on it. Before the release I ran the new reader over all the companies, and not only those eight. A second change I had packed in would have moved ten other figures that nobody had checked. I took it out.
 
 ## Why it prints ranges
 

@@ -59,7 +59,7 @@ Agents type most of the code. I decide what gets built, look at what comes out, 
 
 ### From 1 February 2027
 
-I'm looking for product, founding, forward-deployed or applied-AI work. A contract from Istanbul suits me best. A role is good too, and for the right one I'd move.
+I'm looking for product, founding, forward-deployed or applied-AI work. A role or a long contract, from Istanbul. For the right role I'd move.
 
 Tell me what you want built, and I'll tell you how I'd build it and where I think it breaks first. On a call I can open the homework reader for you, filled with invented pupils.
 
