@@ -1,6 +1,6 @@
 # 241 forecasts, archived before the result
 
-*Sağlama, my own product, reads the financial statements of 284 listed companies in Türkiye. In September 2026 I turned an index's own public rules into code and called its review in advance. The forecast and its result can be checked from outside.*
+*Sağlama, my own product, reads the financial statements of 325 listed companies in Türkiye. In September 2026 I turned an index's own public rules into code and called its review in advance. The forecast and its result can be checked from outside.*
 
 Twice a year Borsa Istanbul decides which companies may stay in its participation index, the one built on the rules of Islamic finance. Companies file a form with three ratios and four yes-or-no questions, and the rules are public. So I wrote the rules as code, ran all 241 members through them, and published my list before the exchange published its own.
 
