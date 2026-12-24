@@ -2,7 +2,7 @@
 
 *Sağlama, my own product, reads the financial statements of 325 listed companies in Türkiye. In September 2026 I turned an index's own public rules into code and called its review in advance. The forecast and its result can be checked from outside.*
 
-Twice a year Borsa Istanbul decides which companies may stay in its participation index, the one built on the rules of Islamic finance. Companies file a form with three ratios and four yes-or-no questions, and the rules are public. So I wrote the rules as code, ran all 241 members through them, and published my list before the exchange published its own.
+Twice a year Borsa Istanbul decides which companies may stay in its participation index, the one built on the rules of Islamic finance. Companies file a form with three ratios and four yes-or-no questions, and the rules are public. So I wrote the rules as code, ran my list of 241 members through them, and published my list before the exchange published its own.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/index-241-dark.png">
@@ -13,17 +13,17 @@ That is 238 of 241. The honest baseline is high: "everyone stays" would have sco
 
 There is no machine learning in it. Three limits, a ten percent margin above each, and about 240 forms read exactly. The margin matters more than it looks: without it I would have accused eleven companies that stayed. Two institutions have an empty form, and I set them to "stays" by hand before the freeze, because the exchange already listed them that way. Without that it would have been 236.
 
-It is one review. Ask me again after the next one.
+It is one review. Replayed on the four before it, with only the forms filed by each deadline, the same rule is wrong on 28 of 954 names and "nothing changes" on 149. [All of it, name by name](https://github.com/savastutumlu95/index-forecast-241/blob/main/earlier-reviews/RESULTS.md). The next real one is April 2027, and [its rule is public already](https://github.com/savastutumlu95/index-forecast-241/blob/main/may-2027/PLAN.md).
 
 [Run the forecast yourself](https://github.com/savastutumlu95/index-forecast-241): it downloads the archived list, works out every call again and compares it with what happened. The [engine](https://github.com/savastutumlu95/saglama-engine) that reads the statements is open too.
 
 ## How you can tell I didn't edit it afterwards
 
-A date in my own private repository proves nothing to you. So the list was frozen on 28 September at 08:52 in Istanbul, in the [Internet Archive](https://web.archive.org/web/20260928055246/https://www.saglama.com/cagri) (in Turkish). The [exchange's notice](https://www.kap.org.tr/en/Bildirim/1669816) came on 29 September at 23:00. After the freeze the code loads the saved file and never computes it again, and the scoring reads that same file.
+A date in my own private repository proves nothing to you. So the list was frozen on 28 September at 08:52 in Istanbul, in the [Internet Archive](https://web.archive.org/web/20260928055246/https://www.saglama.com/cagri) (in Turkish). [An earlier copy](https://web.archive.org/web/20260924044833/https://www.saglama.com/cagri), from the morning of 24 September, the last day for the forms, already names 29 of the 31. The [exchange's notice](https://www.kap.org.tr/en/Bildirim/1669816) came on 29 September at 23:00. After the freeze the code loads the saved file and never computes it again, and the scoring reads that same file.
 
 ## The three I got wrong
 
-1. **An old list.** One company had left the index on 10 September. My member list was from July.
+1. **An old list.** One company had left the index on 10 September. My member list was from July, so seven newer members had no call from me either. On the exchange's own list of that day, 247 names, the same rule is wrong on 5.
 2. **An answer I had and didn't use.** One company had said "yes" to a question on its form. My form reader had stored that yes four days before the freeze. The forecast function read the three ratios and dropped the four questions. Of all the forms on my disk it was the only one with a yes.
 3. **An event after the freeze.** One company asked a court for protection from its creditors a day later.
 
