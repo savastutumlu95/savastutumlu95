@@ -57,10 +57,8 @@ About $510,000 of ad budget since 2023. $430,000 of it went into one surgeon's a
 
 Agents type most of the code. I decide what gets built, look at what comes out, and find out why it breaks. The check that refused the child's paper was careful code, and its tests passed. It took a child to show it was wrong. Answering for that is my job.
 
-### From 1 February 2027
+### Tell me what you want built
 
-I'm looking for product, founding, forward-deployed or applied-AI work. A role or a long contract, from Istanbul. For the right role I'd move.
-
-Tell me what you want built, and I'll tell you how I'd build it and where I think it breaks first. On a call I can open the homework reader for you, filled with invented pupils.
+I'll tell you how I'd build it and where I think it breaks first. On a call I can open the homework reader for you, filled with invented pupils.
 
 **savas@savastutumlu.com** · [CV](https://savastutumlu.com/cv/) · [Proof sheet](https://savastutumlu.com/proof/) · [LinkedIn](https://linkedin.com/in/savas-tutumlu)
