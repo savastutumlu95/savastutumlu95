@@ -55,6 +55,12 @@ About $510,000 of ad budget since 2023. $430,000 of it went into one surgeon's a
 
 [Otocropper](https://okulyazilimevi.com/otocropper) (page in Turkish), a Mac app that cuts a scanned question book into single questions, with a small vision model I trained myself. On six exam booklets it had never seen, its new version handed over about 89 of 100 questions ready to use; the old one 24. [The public test, failures included](https://github.com/savastutumlu95/otocropper). A [3D island](https://savastutumlu.com/work/) you sail around in a browser, built on an open-source engine, where homework done right fills the tank. [SetupMotion](https://setupmotion.com), which turns a product manual into an assembly film.
 
+### In somebody else's project
+
+[complydoc](https://github.com/complydoc/complydoc) finds personal numbers in documents before an AI reads them. It didn't know the Turkish ones, so I sent it the ID number and the tax number on 28 December 2026, and [its author merged them the same day](https://github.com/complydoc/complydoc/pull/362).
+
+On a Turkish invoice "V.D." is the tax office. In a Dutch name "v.d." is "van der". My first version took a Dutch phone number for a Turkish tax number. "I would've missed the Dutch phone number case entirely," wrote Duarte Cardoso, who made complydoc.
+
 ### In the AI age, the pilot matters
 
 I decide what gets built, look at what comes out, and find out why it breaks. The check that refused the child's paper was careful code, and its tests passed. It took a child to show it was wrong. Answering for that is my job.
