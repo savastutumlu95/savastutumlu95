@@ -41,6 +41,8 @@ In July 2026 finished jobs kept coming back in the next day's plan. The planners
 
 [Mawla](https://www.mawla.app), my prayer app, ran a minute early at sunset. I added a minute, compared six cities and shipped it. Every day I had compared was in October. When I checked the year ahead, my fix was late on 254 of 387 days in Istanbul, so I threw it away and moved to the official tables.
 
+The path a reminder takes is open: [mawla-reminders](https://github.com/savastutumlu95/mawla-reminders), the phone, the server and the database in TypeScript and SQL. `npm cit` tests it and plays a week for four phones. The page also tells about a repair that passed every test and would have changed nothing on a real phone.
+
 [How a reminder finds its minute](case-studies/prayer-times.md) · [All four apps](https://apps.apple.com/us/developer/savas-tutumlu/id1875907690)
 
 ### Google Ads, in code
