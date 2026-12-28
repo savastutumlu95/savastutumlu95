@@ -55,12 +55,14 @@ About $510,000 of ad budget since 2023. $430,000 of it went into one surgeon's a
 
 [Otocropper](https://okulyazilimevi.com/otocropper) (page in Turkish), a Mac app that cuts a scanned question book into single questions, with a small vision model I trained myself. On six exam booklets it had never seen, its new version handed over about 89 of 100 questions ready to use; the old one 24. [The public test, failures included](https://github.com/savastutumlu95/otocropper). A [3D island](https://savastutumlu.com/work/) you sail around in a browser, built on an open-source engine, where homework done right fills the tank. [SetupMotion](https://setupmotion.com), which turns a product manual into an assembly film.
 
-### Coding agents
+### In the AI age, the pilot matters
 
-Agents type most of the code. I decide what gets built, look at what comes out, and find out why it breaks. The check that refused the child's paper was careful code, and its tests passed. It took a child to show it was wrong. Answering for that is my job.
+I decide what gets built, look at what comes out, and find out why it breaks. The check that refused the child's paper was careful code, and its tests passed. It took a child to show it was wrong. Answering for that is my job.
 
 ### Tell me what you want built
 
 I'll tell you how I'd build it and where I think it breaks first. On a call I can open the homework reader for you, filled with invented pupils.
 
 **savas@savastutumlu.com** · [CV](https://savastutumlu.com/cv/) · [Proof sheet](https://savastutumlu.com/proof/) · [LinkedIn](https://linkedin.com/in/savas-tutumlu)
+
+I'm an economics graduate of UC Santa Cruz (B.A., 2018) who builds the software himself.

@@ -35,7 +35,7 @@ One question had been left blank. There was nothing to count, so the model repor
 
 I took the check out that afternoon. Two weeks later the design changed underneath it: "blank" became an answer the model has to give in words, so saying nothing and seeing nothing are now two different things.
 
-Coding agents type most of this code, and this was careful code. It just didn't know that children leave questions empty.
+This was careful code. It just didn't know that children leave questions empty.
 
 ## The filter that hid questions
 
