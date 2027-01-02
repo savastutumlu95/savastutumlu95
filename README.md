@@ -8,7 +8,9 @@ Pupils photograph their paper homework. A rented vision model reads each answer 
 
 One day in September it refused a child's whole paper three times, because one question was blank. A check of mine wanted to know how many parts the answer had, and there was no answer. I took the check out the same afternoon. Now the model has to say "blank" in words, a missing part is read again, and an answer the model is unsure of goes on a list for the teacher.
 
-[How a paper gets its score](case-studies/homework-reader.md)
+How often is it right? On New Year's Day 2027 I ran it on 2,086 handwritten maths answers from China, Britain and the United States that people had already marked. The keys and the rules were public first, and the first run counts. On school pages from China it gave the same mark as the people on 94.1% of the answers, about as often as two people agree, and refused 3 of the 57 pages. On exams where half an answer earns part of the marks, it's behind people.
+
+**[The test, with every mistake it made](https://github.com/savastutumlu95/homework-marking-test)** · [How a paper gets its score](case-studies/homework-reader.md)
 
 ### 241 companies, called before the exchange spoke
 

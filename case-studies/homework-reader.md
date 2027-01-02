@@ -45,9 +45,27 @@ I had a check for exactly this case, "is every question of the key on the paper?
 
 The school noticed before I did. The filter went the same day, and the papers were scored again. Since then I ask of every check where its input comes from. If it comes from the thing it is checking, it will agree with it.
 
+## How often it's right
+
+On 1 January 2027 I ran it on 2,086 handwritten maths answers from three public collections, where people had already marked every one. The answers, the keys, the rules and the counting program went online first, so I couldn't pick a flattering number afterwards.
+
+| | Same mark as the people | Two people agree |
+|---|--:|--:|
+| School pages from China | **94.1%** | about 94.5% |
+| British mock exams | **74.5%** | 79.7% |
+| The American school test | **78.4%** | about 95% |
+
+It refused 3 of the 57 pages from China and none of the other 594. On the two exams an answer can earn part of the marks, and that's where it is weak.
+
+The mistake I go after first: 15 of the 38 wrong answers it let through, it had read the key into the paper. A pupil wrote $52500.00, the key says $525, and the machine "saw" $525.
+
+The test also found two faults in my own code. One called an answer empty that was there, the other turned a right letter into a wrong one. Both were repaired the same day.
+
+[Every mistake, with pictures](https://github.com/savastutumlu95/homework-marking-test/blob/main/RESULTS.md)
+
 ## What I don't claim
 
-No teacher has measured how often the reading is right, so I give no accuracy figure. The number I want first: two teachers grade the same sample without seeing the machine's score. Until somebody has done that, the teacher keeps the last word.
+None of these pages came from the school, and none was in Turkish. Two teachers grading the same sample of the school's own papers, without seeing the machine's score: that number I still don't have. Until then, and after it, the teacher keeps the last word.
 
 ---
 
