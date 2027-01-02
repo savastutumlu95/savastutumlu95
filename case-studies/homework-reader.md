@@ -59,8 +59,6 @@ It refused 3 of the 57 pages from China and none of the other 594. On the two ex
 
 The mistake I go after first: 15 of the 38 wrong answers it let through, it had read the key into the paper. A pupil wrote $52500.00, the key says $525, and the machine "saw" $525.
 
-The test also found two faults in my own code. One called an answer empty that was there, the other turned a right letter into a wrong one. Both were repaired the same day.
-
 [Every mistake, with pictures](https://github.com/savastutumlu95/homework-marking-test/blob/main/RESULTS.md)
 
 ## What I don't claim
